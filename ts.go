@@ -1,7 +1,7 @@
 // Package tsserver implements a simple wrapper around fs.FS to intercept calls
 // to open JavaScript files, and instead open their Typescript equivalents and
 // generate the JavaScript.
-package tsserver // import "vimagination.zapto.org/tsserver"
+package tsserver
 
 import (
 	"bytes"
